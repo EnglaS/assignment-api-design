@@ -1,0 +1,28 @@
+{
+  "name": "assignment-api-design",
+  "version": "1.0.0",
+  "description": "Clearly state the name of your API project.",
+  "main": "./src_test/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node ./src_test/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.lnu.se/1dv027/student/es226if/assignment-api-design"
+  },
+  "author": "Engla Sundström (es226if@student.lnu.se)",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "apollo-server-express": "^3.13.0",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "graphql": "^16.10.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}

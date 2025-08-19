@@ -1,0 +1,7 @@
+node_modules/
+data/
+uploads/
+images/
+dist/
+public/uploads/
+*.log
